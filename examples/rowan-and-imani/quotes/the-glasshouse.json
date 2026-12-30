@@ -1,0 +1,20 @@
+{
+  "id": "the-glasshouse",
+  "source": "Email from the venue",
+  "date": "2031-01-06",
+  "currency": "USD",
+  "guests": 70,
+  "max_guests": 80,
+  "lines": [
+    { "label": "Venue hire", "amount": 4000, "per": "event", "counts_to_minimum": false },
+    { "label": "Dinner", "amount": 95, "per": "guest" },
+    { "label": "Wine", "amount": 25, "per": "guest", "estimate": true }
+  ],
+  "minimum_spend": 9000,
+  "tax_rate": null,
+  "service_rate": 0.18,
+  "tip_rate": 0,
+  "deposit": "25% to hold the date",
+  "cancellation": "Deposit kept within 90 days",
+  "open_questions": ["Is there a corkage fee for our own wine?"]
+}

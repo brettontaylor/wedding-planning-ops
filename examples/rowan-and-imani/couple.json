@@ -1,0 +1,12 @@
+{
+  "partners": [
+    { "name": "Rowan", "weights": { "setting": 5, "food_and_wine": 3, "guest_travel": 2, "cost": 3, "ease": 2, "weather_plan": 3 } },
+    { "name": "Imani", "weights": { "setting": 3, "food_and_wine": 5, "guest_travel": 5, "cost": 2, "ease": 3, "weather_plan": 2 } }
+  ],
+  "dealbreakers": ["No step-free access"],
+  "style": "Garden supper, candles, nothing formal",
+  "voice": "Warm, brief, first names",
+  "currency": "USD",
+  "events": [ { "name": "wedding", "dates": ["2031-06"], "guests_min": 60, "guests_max": 80, "budget": 30000, "guest_origins": ["Fairhaven", "Port Ellery"] } ],
+  "undecided": ["Exact date", "Band or DJ"]
+}

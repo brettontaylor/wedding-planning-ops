@@ -1,0 +1,4 @@
+id,name,type,event,status,place,link,contact,last_contact,waiting_on,next_step,due,notes
+the-glasshouse,The Glasshouse,venue,wedding,quoted,Fairhaven,https://example.com/glasshouse,events@example.com,2031-01-06,us,Ask about tax and tip,2031-01-20,
+old-orchard-barn,Old Orchard Barn,venue,wedding,contacted,Port Ellery,https://example.com/orchard,hello@example.com,2031-01-04,them,Follow up on availability,2031-01-12,
+harbor-loft,Harbor Loft,venue,wedding,declined,Port Ellery,https://example.com/loft,,,,,,"Stairs only, no lift"

@@ -1,0 +1,12 @@
+{
+  "partners": [
+    { "name": "Partner 1", "weights": { "setting": 3, "food_and_wine": 3, "guest_travel": 3, "cost": 3, "ease": 3, "weather_plan": 3 } },
+    { "name": "Partner 2", "weights": { "setting": 3, "food_and_wine": 3, "guest_travel": 3, "cost": 3, "ease": 3, "weather_plan": 3 } }
+  ],
+  "dealbreakers": [],
+  "style": "",
+  "voice": "",
+  "currency": "USD",
+  "events": [ { "name": "wedding", "dates": [], "guests_min": null, "guests_max": null, "budget": null, "guest_origins": [] } ],
+  "undecided": []
+}

@@ -1,0 +1,64 @@
+{
+  "id": "old-orchard-barn",
+  "date": "2031-01-05",
+  "evidence": {
+    "setting": {
+      "score": 4,
+      "why": "Orchard and timber barn",
+      "source": "https://example.com/orchard",
+      "checked": "2031-01-05"
+    },
+    "food_and_wine": {
+      "score": 5,
+      "why": "Wood-fired menu",
+      "source": "https://example.com/orchard",
+      "checked": "2031-01-05"
+    },
+    "guest_travel": {
+      "score": 2,
+      "why": "90 minutes from the station",
+      "source": "https://example.com/orchard",
+      "checked": "2031-01-05"
+    },
+    "cost": {
+      "score": 4,
+      "why": "Lower hire fee",
+      "source": "https://example.com/orchard",
+      "checked": "2031-01-05"
+    },
+    "ease": {
+      "score": 3,
+      "why": "Bring your own rentals",
+      "source": "https://example.com/orchard",
+      "checked": "2031-01-05"
+    },
+    "weather_plan": {
+      "score": null,
+      "why": "Not stated",
+      "source": "",
+      "checked": "2031-01-05"
+    }
+  },
+  "partners": {
+    "Rowan": {
+      "setting": 5,
+      "food_and_wine": 4,
+      "guest_travel": 4,
+      "cost": 4,
+      "ease": 3,
+      "weather_plan": 3
+    },
+    "Imani": {
+      "setting": 3,
+      "food_and_wine": 5,
+      "guest_travel": 1,
+      "cost": 4,
+      "ease": 3,
+      "weather_plan": 3
+    }
+  },
+  "dealbreakers": [],
+  "unknown": [
+    "Rain plan"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "harbor-loft",
+  "date": "2031-01-05",
+  "evidence": {
+    "setting": {
+      "score": 4,
+      "why": "Harbor views",
+      "source": "https://example.com/loft",
+      "checked": "2031-01-05"
+    },
+    "food_and_wine": {
+      "score": 3,
+      "why": "Outside caterers only",
+      "source": "https://example.com/loft",
+      "checked": "2031-01-05"
+    },
+    "guest_travel": {
+      "score": 5,
+      "why": "In the center",
+      "source": "https://example.com/loft",
+      "checked": "2031-01-05"
+    },
+    "cost": {
+      "score": 4,
+      "why": "Low hire fee",
+      "source": "https://example.com/loft",
+      "checked": "2031-01-05"
+    },
+    "ease": {
+      "score": 2,
+      "why": "Everything brought in",
+      "source": "https://example.com/loft",
+      "checked": "2031-01-05"
+    },
+    "weather_plan": {
+      "score": 5,
+      "why": "Indoors",
+      "source": "https://example.com/loft",
+      "checked": "2031-01-05"
+    }
+  },
+  "partners": {},
+  "dealbreakers": [
+    "No step-free access"
+  ],
+  "unknown": []
+}

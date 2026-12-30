@@ -1,0 +1,19 @@
+{
+  "id": "vendor-id",
+  "source": "Email from the venue",
+  "date": "YYYY-MM-DD",
+  "currency": "USD",
+  "guests": 50,
+  "max_guests": null,
+  "lines": [
+    { "label": "Venue hire", "amount": null, "per": "event" },
+    { "label": "Dinner", "amount": null, "per": "guest" }
+  ],
+  "minimum_spend": null,
+  "tax_rate": null,
+  "service_rate": null,
+  "tip_rate": null,
+  "deposit": "",
+  "cancellation": "",
+  "open_questions": []
+}

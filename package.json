@@ -1,0 +1,14 @@
+{
+  "name": "wedding-planning-ops",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plan a wedding with an AI coding tool, on your own computer",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "wedding-ops": "scripts/ops.mjs" },
+  "scripts": {
+    "test": "node --test tests/ops.test.mjs",
+    "privacy": "node scripts/privacy-scan.mjs"
+  }
+}

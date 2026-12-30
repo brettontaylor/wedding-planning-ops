@@ -1,0 +1,8 @@
+{
+  "id": "vendor-id",
+  "date": "YYYY-MM-DD",
+  "evidence": { "setting": { "score": null, "why": "", "source": "", "checked": "YYYY-MM-DD" } },
+  "partners": {},
+  "dealbreakers": [],
+  "unknown": []
+}

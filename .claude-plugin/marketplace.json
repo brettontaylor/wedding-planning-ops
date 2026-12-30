@@ -1,0 +1,8 @@
+{
+  "name": "wedding-planning-ops",
+  "description": "Plan a wedding with an AI coding tool",
+  "owner": { "name": "wedding-planning-ops contributors" },
+  "plugins": [
+    { "name": "wedding-ops", "source": "./", "description": "Score venues, draft inquiries, work out all-in quotes and track wedding planning" }
+  ]
+}

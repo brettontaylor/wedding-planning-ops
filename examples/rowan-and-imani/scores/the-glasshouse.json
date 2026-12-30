@@ -1,0 +1,62 @@
+{
+  "id": "the-glasshouse",
+  "date": "2031-01-05",
+  "evidence": {
+    "setting": {
+      "score": 5,
+      "why": "Victorian glasshouse and walled garden",
+      "source": "https://example.com/glasshouse",
+      "checked": "2031-01-05"
+    },
+    "food_and_wine": {
+      "score": 4,
+      "why": "In-house kitchen, own wine allowed",
+      "source": "https://example.com/glasshouse",
+      "checked": "2031-01-05"
+    },
+    "guest_travel": {
+      "score": 4,
+      "why": "15 minutes from the station",
+      "source": "https://example.com/glasshouse",
+      "checked": "2031-01-05"
+    },
+    "cost": {
+      "score": 3,
+      "why": "Mid-range for the town",
+      "source": "https://example.com/glasshouse",
+      "checked": "2031-01-05"
+    },
+    "ease": {
+      "score": 4,
+      "why": "One coordinator",
+      "source": "https://example.com/glasshouse",
+      "checked": "2031-01-05"
+    },
+    "weather_plan": {
+      "score": 5,
+      "why": "Fully indoors if it rains",
+      "source": "https://example.com/glasshouse",
+      "checked": "2031-01-05"
+    }
+  },
+  "partners": {
+    "Rowan": {
+      "setting": 5,
+      "food_and_wine": 3,
+      "guest_travel": 4,
+      "cost": 3,
+      "ease": 4,
+      "weather_plan": 5
+    },
+    "Imani": {
+      "setting": 5,
+      "food_and_wine": 4,
+      "guest_travel": 4,
+      "cost": 2,
+      "ease": 4,
+      "weather_plan": 5
+    }
+  },
+  "dealbreakers": [],
+  "unknown": []
+}
