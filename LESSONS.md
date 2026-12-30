@@ -11,6 +11,7 @@ reveal anyone: no names, places, dates or prices from a real wedding. How to add
 - **Children: one count per household.** Add names if you like. Track a baby due before the wedding separately from the count today.
 - **Far away is a reason to skip the party, not the wedding.** Keep the two choices apart.
 - **Don't invite someone to the party if they won't be invited to the wedding,** unless you've thought about it, such as colleagues.
+- **A guest list inside a synced or shared project gets uploaded with it.** Keep it out before the first name goes in, and back it up another way.
 - **Splitting a close group of friends across two rounds of invitations gets noticed.** Invite the group together.
 
 ## Venues and quotes

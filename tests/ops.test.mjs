@@ -85,3 +85,11 @@ test('the public checks pass, including commit history', () => {
   const r = spawnSync(process.execPath, [path.join(REPO, 'scripts/privacy-scan.mjs'), '--ci'], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
 });
+test('init warns inside another git project until the folder is ignored', () => {
+  const dir = tmp(), env = { WEDDING_OPS_CONFIG: path.join(dir, 'pointer.json') }, home = path.join(dir, 'plans');
+  spawnSync('git', ['init', '-q', dir]);
+  assert.match(run(['init', '--dir', home], env).stdout, /Warning: this folder is inside a git project/);
+  fs.writeFileSync(path.join(dir, '.gitignore'), 'plans/\n');
+  assert.doesNotMatch(run(['init', '--dir', home], env).stdout, /Warning/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});

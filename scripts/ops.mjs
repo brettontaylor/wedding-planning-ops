@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 import * as L from './lib.mjs';
 import { scoreOption, rank } from './score.mjs';
 import { allIn } from './quote.mjs';
@@ -44,6 +45,15 @@ function init({ flags }) {
   keep('data/budget.csv', L.toCsv(L.BUDGET_COLUMNS, []));
   if (!L.inside(dir, L.REPO)) L.writeJson(L.POINTER, { dir });
   console.log(`Wedding folder: ${dir}`);
+  warnIfTracked(dir);
+}
+
+/** A private folder inside another git project would be uploaded with it. */
+function warnIfTracked(dir) {
+  const git = (...a) => spawnSync('git', ['-C', dir, ...a], { encoding: 'utf8' });
+  if (L.inside(dir, L.REPO) || git('rev-parse', '--is-inside-work-tree').stdout?.trim() !== 'true') return;
+  if (git('check-ignore', '-q', 'data/vendors.csv').status !== 0)
+    console.log('Warning: this folder is inside a git project, so your guest list could be uploaded with it. Add the folder to that project\'s .gitignore, and keep a separate backup.');
 }
 
 function check(dir) {

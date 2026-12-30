@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+`init` warns when your wedding folder sits inside another git project.
+
 ## 0.2.0 (2026-12-30)
 
 First public release. Adds the creative director and guest list guides, lessons, and the full feature map.
