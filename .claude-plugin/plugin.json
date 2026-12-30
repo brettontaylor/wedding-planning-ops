@@ -1,6 +1,6 @@
 {
   "name": "wedding-ops",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "wedding-planning-ops contributors" },
-  "description": "Score venues, draft inquiries, work out all-in quotes and track wedding planning"
+  "description": "Free, open-source wedding planner: score venues, draft inquiries, cost quotes, design invitations and track guests"
 }

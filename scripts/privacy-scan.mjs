@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Checks every tracked and new file, and commit history, for private details.
-// Terms come from private-terms.txt in your wedding folder, one per line. That file never belongs in this repo.
+// Terms come from private-terms.txt in your wedding folder, one per line, plus any CSV columns named under
+// "private_lists" in couple.json, so new guests are covered at once. Neither file belongs in this repo.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { REPO, dataDir } from './lib.mjs';
+import { REPO, dataDir, parseCsv, readJson } from './lib.mjs';
 
 const git = (...a) => execFileSync('git', a, { cwd: REPO, encoding: 'utf8', maxBuffer: 2 ** 28 });
 let terms = [];
@@ -13,6 +14,15 @@ if (!ci) {
   const file = path.join(dataDir(), 'private-terms.txt');
   if (!fs.existsSync(file)) { console.error(`Create ${file} first: one private name, email, venue or price per line.`); process.exit(1); }
   terms = fs.readFileSync(file, 'utf8').split(/\r?\n/).map(s => s.trim()).filter(s => s && !s.startsWith('#'));
+  for (const { file: list, columns } of readJson(path.join(dataDir(), 'couple.json')).private_lists || []) {
+    for (const row of parseCsv(fs.readFileSync(path.resolve(dataDir(), list), 'utf8')).rows) for (const c of columns) {
+      if (!(c in row)) throw new Error(`${list} has no column "${c}"`);
+      const value = row[c].replace(/\s*\(.*?\)\s*/g, ' ').trim(), parts = value.split(/\s+/);
+      if (value.includes('@') || parts.length > 1 || /\d{5}/.test(value)) terms.push(value);
+      if (c === 'name' && parts.length > 1 && /^\p{Lu}[\p{L}'-]{3,}$/u.test(parts.at(-1))) terms.push(parts.at(-1));
+    }
+  }
+  terms = [...new Set(terms)];
   if (!terms.length) { console.error(`${file} is empty`); process.exit(1); }
 }
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
